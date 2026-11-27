@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101426">
+  <title>Elsewhere &amp; Us — 100 questions across the multiverse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div class="stars">✧ ✦ ✧</div>
+      <div class="eyebrow">100 questions · infinite possibilities</div>
+      <h1>Elsewhere <em>&amp; Us</em></h1>
+      <p>Imagine the lives you could have lived, the people you might have loved, and the ridiculous adventures hiding in other timelines. Pick a question. Take a detour.</p>
+    </header>
+    <section class="panel">
+      <div class="top">
+        <select id="category" aria-label="Filter questions">
+          <option value="All">All 100 questions</option>
+        </select>
+        <div class="counter" id="counter">Question 1 of 100</div>
+      </div>
+      <div class="card" aria-live="polite">
+        <div class="tag" id="tag"></div>
+        <div class="question" id="question"></div>
+        <div class="number" id="number">01 / 100</div>
+      </div>
+      <div class="actions">
+        <button id="prev">← Previous</button>
+        <button class="primary" id="next">Next question →</button>
+        <button id="random">✧ Open a portal</button>
+      </div>
+      <div class="progress"><div id="bar"></div></div>
+      <p class="how"><strong>House rule:</strong> Guess each other's answer first. Then reveal yours and ask, “Why that one?”</p>
+      <details>
+        <summary>Explore all 100 questions ↓</summary>
+        <div class="list" id="list"></div>
+      </details>
+    </section>
+    <p class="footer">No right answers. No wrong universes. Skip anything you don't feel like answering.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
